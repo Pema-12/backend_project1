@@ -1,0 +1,6 @@
+MERN
+
+m = mongoDb (No SQL Database -- data always store in key value pair)
+E = Express (server)
+R = React (Frontend-- allways client side)
+N = NodesJS (Backend Framework -- JS language)
